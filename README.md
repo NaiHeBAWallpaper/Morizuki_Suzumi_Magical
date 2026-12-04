@@ -1,3 +1,5 @@
+![Morizuki Suzumi (Magical) wallpaper preview](assets/loading.jpg)
+
 # Morizuki Suzumi (Magical)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
